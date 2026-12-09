@@ -1,6 +1,6 @@
 <article class="content-card">
   <a class="card-cover" href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
-    {{ if and (eq .Section "projects") .Params.cover }}
+    {{ if .Params.cover }}
       {{ $cover := resources.Get .Params.cover }}
       {{ with $cover }}{{ $cardCover := .Fill "800x480 Center webp q84" }}<img src="{{ $cardCover.RelPermalink }}" alt="{{ $.Params.cover_alt }}" loading="lazy" decoding="async">{{ end }}
     {{ else }}

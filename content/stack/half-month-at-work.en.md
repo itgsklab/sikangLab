@@ -7,6 +7,8 @@ url: stack/work/half-month-at-work/
 eyebrow: WORK & LIFE
 summary: A personal note on learning the business, testing automation workflows, building a fitness routine, and looking ahead after my first half month at work.
 description: Reflections on my first half month at Bioyond Robotics, from onboarding and business learning to fitness, healthy meals, and the end of 2026.
+cover: media/half-month-at-work/01-school-feature.png
+cover_alt: School WeChat article featuring Sikang Guo's career story
 tags: [Work Reflection, New Job, Life Notes, Fitness]
 date: 2026-12-09T22:00:00+08:00
 authors:

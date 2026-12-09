@@ -7,6 +7,8 @@ url: stack/work/half-month-at-work/
 eyebrow: WORK & LIFE
 summary: 入职半个月后，记录从业务学习、现场测试和阶段汇报，到健身、健康餐与年末期待的生活变化。
 description: 一篇关于入职上海奔曜科技半个月以来的工作适应、业务学习、健身生活与年末感悟的个人随笔。
+cover: media/half-month-at-work/01-school-feature.png
+cover_alt: 学校公众号展示郭思康就业成长故事的文章卡片
 tags: [工作随笔, 入职, 生活记录, 健身]
 date: 2026-12-09T22:00:00+08:00
 authors:
