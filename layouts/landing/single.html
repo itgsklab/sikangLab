@@ -16,8 +16,8 @@
           <div class="reference-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time><b>·</b><span>{{ .ReadingTime }} {{ i18n "minutes" }}</span><b>·</b>{{ partial "article-stats.html" . }}<b>·</b><a href="https://github.com/itgsklab/sikangLab/edit/main/content/{{ .File.Path }}" target="_blank" rel="noopener">{{ i18n "edit_content" }}</a></div>
           <div class="reference-tags">{{ range .Params.tags }}<span>{{ . }}</span>{{ end }}</div>
           <section class="reference-author">
-            {{ with $avatar }}<img src="{{ .RelPermalink }}" alt="{{ if $zh }}郭同学在coding{{ else }}Sikang Guo{{ end }}">{{ end }}
-            <div><small>{{ i18n "author" }}</small><strong>{{ if $zh }}郭同学在coding{{ else }}Sikang Guo{{ end }}</strong><p>{{ i18n "author_role" }}</p><nav aria-label="{{ if $zh }}作者链接{{ else }}Author links{{ end }}"><a href="https://github.com/itgsklab" target="_blank" rel="noopener">GitHub</a><a href="https://x.com/TheOrange991105" target="_blank" rel="noopener">X</a><a href="mailto:guosikang115@163.com">Email</a></nav></div>
+            {{ with $avatar }}<img src="{{ .RelPermalink }}" alt="{{ if $zh }}小郭在coding{{ else }}Sikang Guo{{ end }}">{{ end }}
+            <div><small>{{ i18n "author" }}</small><strong>{{ if $zh }}小郭在coding{{ else }}Sikang Guo{{ end }}</strong><p>{{ i18n "author_role" }}</p><nav aria-label="{{ if $zh }}作者链接{{ else }}Author links{{ end }}"><a href="https://github.com/itgsklab" target="_blank" rel="noopener">GitHub</a><a href="https://x.com/TheOrange991105" target="_blank" rel="noopener">X</a><a href="mailto:guosikang115@163.com">Email</a></nav></div>
           </section>
         </header>
         <aside class="reference-toc reference-toc-mobile"><p class="eyebrow">{{ i18n "table_of_contents" }}</p>{{ .TableOfContents }}</aside>
@@ -91,8 +91,8 @@
   {{ $avatar := resources.Get "media/authors/me.jpg" }}
   <article class="about-page wrap-narrow">
     <section class="about-author">
-      <div class="about-avatar">{{ with $avatar }}<img src="{{ .RelPermalink }}" alt="{{ if $zh }}郭同学在coding{{ else }}Sikang Guo{{ end }}">{{ end }}</div>
-      <div class="about-author-copy"><p class="eyebrow">THE BUILDER</p><h2>{{ if $zh }}郭同学在coding{{ else }}Sikang Guo{{ end }}</h2><p class="about-role">AI Agent <b>|</b> {{ if $zh }}全栈开发{{ else }}Full-stack Development{{ end }}</p><p>{{ if $zh }}关注全栈工程与 AI Agent。习惯把项目中遇到的问题、做过的取舍和最终方案整理成可以再次使用的经验。{{ else }}I focus on full-stack engineering and AI Agents, turning project problems, trade-offs, and final solutions into experience I can reuse.{{ end }}</p>
+      <div class="about-avatar">{{ with $avatar }}<img src="{{ .RelPermalink }}" alt="{{ if $zh }}小郭在coding{{ else }}Sikang Guo{{ end }}">{{ end }}</div>
+      <div class="about-author-copy"><p class="eyebrow">THE BUILDER</p><h2>{{ if $zh }}小郭在coding{{ else }}Sikang Guo{{ end }}</h2><p class="about-role">AI Agent <b>|</b> {{ if $zh }}全栈开发{{ else }}Full-stack Development{{ end }}</p><p>{{ if $zh }}关注全栈工程与 AI Agent。习惯把项目中遇到的问题、做过的取舍和最终方案整理成可以再次使用的经验。{{ else }}I focus on full-stack engineering and AI Agents, turning project problems, trade-offs, and final solutions into experience I can reuse.{{ end }}</p>
         <div class="about-socials"><a href="https://github.com/itgsklab" target="_blank" rel="noopener">GitHub ↗</a><a href="https://x.com/TheOrange991105" target="_blank" rel="noopener">X ↗</a><a href="mailto:guosikang115@163.com">Email ↗</a></div>
       </div>
     </section>
