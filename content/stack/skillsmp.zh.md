@@ -2,6 +2,7 @@
 title: SkillsMP：给 AI 找技能的网站
 type: landing
 article: true
+draft: true
 article_parent: work
 url: stack/work/skillsmp/
 eyebrow: AI TOOLS

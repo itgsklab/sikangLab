@@ -2,6 +2,7 @@
 title: 我读完大厂技术团队的 Vibe Coding 实践，发现真正的变化不只是“用嘴写代码”
 type: landing
 article: true
+draft: true
 article_parent: work
 url: stack/work/vibe-coding/
 eyebrow: AI CODING

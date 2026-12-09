@@ -2,6 +2,7 @@
 title: 小林简历是什么？一篇文章看懂这个技术人简历工具
 type: landing
 article: true
+draft: true
 article_parent: work
 url: stack/work/xiaolin-resume/
 eyebrow: CAREER TOOLS

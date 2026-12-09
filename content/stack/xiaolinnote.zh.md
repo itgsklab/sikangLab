@@ -2,6 +2,7 @@
 title: 我最近发现的一个大模型学习网站：小林面试笔记
 type: landing
 article: true
+draft: true
 article_parent: work
 url: stack/work/xiaolinnote/
 eyebrow: AI LEARNING

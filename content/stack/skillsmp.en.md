@@ -2,6 +2,7 @@
 title: "SkillsMP: A Place to Discover Skills for AI"
 type: landing
 article: true
+draft: true
 article_parent: work
 url: stack/work/skillsmp/
 eyebrow: AI TOOLS

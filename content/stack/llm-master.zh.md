@@ -2,6 +2,7 @@
 title: 从聊天机器人到 AI 应用：一张图读懂大模型学习路线
 type: landing
 article: true
+draft: true
 article_parent: work
 url: stack/work/llm-master/
 eyebrow: AI LEARNING

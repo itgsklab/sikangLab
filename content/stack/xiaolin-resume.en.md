@@ -2,6 +2,7 @@
 title: "Xiaolin Resume: A Practical Resume Builder for Tech Candidates"
 type: landing
 article: true
+draft: true
 article_parent: work
 url: stack/work/xiaolin-resume/
 eyebrow: CAREER TOOLS

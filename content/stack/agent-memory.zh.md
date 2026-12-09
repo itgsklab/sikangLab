@@ -2,6 +2,7 @@
 title: 我读完大厂技术团队的 Agent 记忆实践，发现“记住”不是保存全部聊天记录
 type: landing
 article: true
+draft: true
 article_parent: agent
 url: stack/agent/agent-memory/
 eyebrow: AGENT MEMORY

@@ -2,6 +2,7 @@
 title: "What I Learned from Big Tech's Vibe Coding Practices: It Is More Than ‘Coding by Talking’"
 type: landing
 article: true
+draft: true
 article_parent: work
 url: stack/work/vibe-coding/
 eyebrow: AI CODING

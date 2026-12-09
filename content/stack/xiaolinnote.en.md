@@ -2,6 +2,7 @@
 title: A Visual Guide to Xiaolin's AI Interview Notes
 type: landing
 article: true
+draft: true
 article_parent: work
 url: stack/work/xiaolinnote/
 eyebrow: AI LEARNING
