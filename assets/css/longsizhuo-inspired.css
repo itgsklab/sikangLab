@@ -229,7 +229,9 @@ h1,h2,h3,.site-brand{font-family:Poppins,Inter,sans-serif}
 .ls-writing-grid .content-card{min-height:245px;border:1px solid transparent;background:var(--ls-panel);box-shadow:none}
 .ls-writing-grid .content-card:hover{border-color:rgba(139,92,246,.5);box-shadow:var(--ls-shadow)}
 .ls-writing-grid .card-cover{display:none}
+.ls-writing-grid .content-card.has-cover .card-cover{display:block;height:150px;aspect-ratio:auto}
 .ls-writing-grid .card-body{display:flex;flex-direction:column;height:100%;padding:26px}
+.ls-writing-grid .content-card.has-cover .card-body{height:auto;min-height:245px}
 .ls-writing-grid .card-meta{order:3;margin-top:auto;padding-top:22px}
 .ls-writing-grid .card-body h3{margin:12px 0;font-size:19px}
 .ls-writing-grid .card-body p{font-size:13px;line-height:1.65}

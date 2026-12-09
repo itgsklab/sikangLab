@@ -1,4 +1,4 @@
-<article class="content-card">
+<article class="content-card{{ if .Params.cover }} has-cover{{ end }}">
   <a class="card-cover" href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
     {{ if .Params.cover }}
       {{ $cover := resources.Get .Params.cover }}
